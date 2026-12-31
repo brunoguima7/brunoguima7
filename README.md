@@ -1,17 +1,26 @@
-### Olá, eu sou o Bruno Guimarães! 👋
+# Bruno Guimarães
 
-Sou um Desenvolvedor Fullstack Formado em Análise e Desenvolvimento de Sistemas e Pós-graduado em Fullstack Development.
-### Tecnologias que utilizo:
+**Desenvolvedor full stack** · São Paulo, Brasil
 
-<div>
-    <img src="https://skillicons.dev/icons?i=javascript,typescript,react,next,tailwind,mongo,git" />
-</div>
+[Portfólio](https://brunoguimaraesdev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/bruno-guimaraes77/) · [E-mail](mailto:devbrunoguimaraes@gmail.com)
 
-### Contate-me:
+Desenvolvo sistemas web e automatizo rotinas de trabalho. Gosto de começar acompanhando quem usa o sistema. Onde a equipe precisa copiar dados de uma tela para outra? Que informação falta para decidir o próximo passo?
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruno-guimar%C3%A3es-4b6348209/) 
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devbrunoguimaraes@gmail.com)
+## Na prática
 
-[Visite meu Portfólio!](https://brunoguimaraesdev.vercel.app)
+Em um projeto para a **Sabesp**, trabalhei nas regras de negócio e desenvolvi telas para acompanhar as equipes de leitura em campo. A operação passou a consultar em um só lugar a localização dos leituristas, o último sincronismo e os dados das leituras. Também automatizei a coleta de dados de outros sistemas com **Python, Selenium e Pandas**.
 
+## Projetos públicos
 
+| Projeto | O que você encontra | Código |
+| --- | --- | --- |
+| **Diário de Classe** | Plataforma que desenvolvemos na FIAP para professores da rede pública publicarem conteúdos para os alunos. | [Interface](https://github.com/FIAPGrupo20/DiarioDeClasseFront) · [API](https://github.com/FIAPGrupo20/DiarioDeClasse) |
+| **Portfólio** | Meu site pessoal, com estudos de caso sobre desenvolvimento, automação e implantação de sistemas. | [Repositório](https://github.com/brunoguima7/portfolio) |
+
+## Tecnologias
+
+**Web** · TypeScript, React, Next.js e Tailwind CSS
+
+**Dados e automação** · Python, Pandas, Selenium e MongoDB
+
+Sou formado em Análise e Desenvolvimento de Sistemas e pós-graduado em Full Stack Development pela FIAP.
