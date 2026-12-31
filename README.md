@@ -2,7 +2,7 @@
 
 **Full Stack Developer**
 
-Desenvolvo aplicações web e APIs com JavaScript e TypeScript. Trabalho com React e Next.js na interface e uso Python para automatizar tarefas que envolvem vários sistemas.
+Desenvolvo aplicações web e sistemas personalizados de ponta a ponta, com foco na otimização de processos, incluindo também o desenvolvimento de automações e integrações.
 
 Sou formado em Análise e Desenvolvimento de Sistemas e pós-graduado em Full Stack Development pela FIAP.
 
