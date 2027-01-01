@@ -12,4 +12,4 @@ Sou formado em Análise e Desenvolvimento de Sistemas e pós-graduado em Full St
 
 ---
 
-[Portfólio ↗](https://brunoguimaraesdev.vercel.app) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/bruno-guimaraes77/) &nbsp; · &nbsp; [E-mail](mailto:devbrunoguimaraes@gmail.com)
+[Portfólio ↗](https://brunoguimaraesdev.vercel.app) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/bruno-guimaraes77/) &nbsp; · &nbsp; [E-mail](mailto:devbrunoguimaraes@gmail.com)  &nbsp; · &nbsp; [Synora ↗](https://www.synorasmartoperations.com)
